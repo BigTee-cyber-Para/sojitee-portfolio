@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090B09">
+
+  <meta
+    name="description"
+    content="Soji Tee — Full-Stack Developer and UI/UX Designer creating thoughtful digital experiences and functional web applications."
+  >
+
+  <title>Soji Tee | Full-Stack Developer & UI/UX Designer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <header class="navbar">
+
+    <a class="logo" href="index.html">
+      SOJITEE<span>®</span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="nav-links"
+      type="button"
+    >
+      ☰
+    </button>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="about.html">About</a>
+      <a class="nav-contact" href="index.html#contact">Let's Talk ↗</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero section" id="home">
+
+      <div class="hero-layout">
+
+        <div class="hero-copy">
+
+          <p class="eyebrow">
+            FULL-STACK DEVELOPER & UI/UX DESIGNER
+          </p>
+
+          <h1>
+            I design digital experiences and build them into
+            <span>reality.</span>
+          </h1>
+
+          <p class="hero-text">
+            I create thoughtful user experiences and turn them into
+            functional, responsive web applications. Combining
+            creativity and technology to bring ideas to life.
+          </p>
+
+          <div class="hero-actions">
+
+            <a class="button button-primary" href="#projects">
+              Explore My Work ↘
+            </a>
+
+            <a class="button button-outline" href="#contact">
+              Let's Collaborate
+            </a>
+
+          </div>
+
+          <div class="hero-social">
+            <span>AVAILABLE FOR PROJECTS</span>
+            <span class="availability-dot"></span>
+          </div>
+
+        </div>
+
+
+        <!-- PROFILE PHOTO -->
+
+        <div class="hero-profile">
+
+          <div class="profile-glow"></div>
+
+          <img
+            src="assets/images/profiles.png"
+            alt="Soji Tee, Full-Stack Developer and UI/UX Designer"
+            class="profile-photo"
+          >
+
+          <div class="profile-label">
+            <span>SOJI TEE</span>
+            <span>DEVELOPER · DESIGNER</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
+    <section class="section" id="projects">
+
+      <p class="eyebrow">
+        SELECTED WORK
+      </p>
+
+      <h2>
+        Projects that solve problems.
+      </h2>
+
+      <p class="hero-text">
+        A collection of digital products, websites, and
+        user experiences I've designed and developed.
+      </p>
+
+
+      <div class="project-grid" id="project-grid">
+
+
+        <!-- ARTVERSES PROJECT -->
+
+        <article class="project-card">
+
+          <img
+            class="project-image"
+            src="assets/images/artverse-logo.png.png"
+            alt="Artverses creative marketplace website"
+            loading="lazy"
+          >
+
+          <p class="project-category">
+            FULL-STACK DEVELOPMENT
+          </p>
+
+          <h3>
+            Artverses — Creative Marketplace
+          </h3>
+
+          <p>
+            A multi-creator marketplace designed to help
+            artists, music producers, writers, and filmmakers
+            showcase and sell their creative work.
+          </p>
+
+          <div class="project-tech">
+            <span>Next.js</span>
+            <span>Supabase</span>
+            <span>Paystack</span>
+          </div>
+
+          <div class="project-actions">
+
+            <a
+              href="https://artverses-nine.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary"
+            >
+              Visit Website ↗
+            </a>
+
+          </div>
+
+        </article>
+<article class="project-card">
+  <div class="project-image">
+    <img
+      src="assets/images/caretaker.png"
+      alt="Caretaker property rental website"
+    >
+  </div>
+
+  <div class="project-info">
+    <span class="project-category">WEB DEVELOPMENT</span>
+
+    <h3>Caretaker</h3>
+
+    <p>
+      A Nigerian property rental platform that helps users find homes
+      and shops while providing transparent agent fees and direct
+      contact with property listers.
+    </p>
+
+    <div class="project-tech">
+      <span>Next.js</span>
+      <span>React</span>
+      <span>Web Development</span>
+    </div>
+
+    <a
+      href="https://caretaker-six.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="project-link"
+    >
+      View Live Project ↗
+    </a>
+  </div>
+</article>
+
+        <!-- PRIVATE CHAT APP -->
+
+        <article class="project-card">
+
+          <p class="project-category">
+            FULL-STACK DEVELOPMENT
+          </p>
+
+          <h3>
+            Private Chat App
+          </h3>
+
+          <p>
+            A private messaging website built to make
+            communication easier between friends. Developed
+            using HTML, CSS, JavaScript, and Supabase.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Supabase</span>
+          </div>
+
+          <div class="project-actions">
+
+            <a
+              href="https://chipper-rugelach-d02455.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary"
+            >
+              Visit Website ↗
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- UI/UX DESIGN PROJECT -->
+
+        <article class="project-card">
+
+          <p class="project-category">
+            UI/UX DESIGN
+          </p>
+
+          <h3>
+            Map — Community
+          </h3>
+
+          <p>
+            A UI/UX design project created in Figma.
+            Explore the design and interface through the
+            original Figma project.
+          </p>
+
+          <div class="project-tech">
+            <span>Figma</span>
+            <span>UI Design</span>
+            <span>UX Design</span>
+          </div>
+
+          <div class="project-actions">
+
+            <a
+              href="https://www.figma.com/design/zjr80htmeeSlsZ9Ot5WWxH/Map--Community-?node-id=0-1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary"
+            >
+              View Figma Project ↗
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- ADD FUTURE PROJECTS HERE -->
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS SECTION ================= -->
+
+    <section class="section" id="skills">
+
+      <p class="eyebrow">
+        MY TOOLKIT
+      </p>
+
+      <h2>
+        Design meets engineering.
+      </h2>
+
+      <p class="hero-text">
+        The tools and technologies I use to design,
+        develop, and bring digital ideas to life.
+      </p>
+
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+
+          <h3>
+            Frontend Development
+          </h3>
+
+          <p>
+            HTML, CSS, JavaScript, responsive interfaces.
+          </p>
+
+        </article>
+
+
+        <article class="skill-card">
+
+          <h3>
+            Backend Development
+          </h3>
+
+          <p>
+            Node.js, Express, REST APIs.
+          </p>
+
+        </article>
+
+
+        <article class="skill-card">
+
+          <h3>
+            Database Management
+          </h3>
+
+          <p>
+            MySQL, Supabase, Prisma, data modelling.
+          </p>
+
+        </article>
+
+
+        <article class="skill-card">
+
+          <h3>
+            UI/UX Design
+          </h3>
+
+          <p>
+            Figma, wireframing, prototyping, user flows,
+            interface design.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="section contact-section" id="contact">
+
+      <p class="eyebrow">
+        HAVE A PROJECT IN MIND?
+      </p>
+
+      <h2>
+        Let's build something meaningful.
+      </h2>
+
+      <p class="hero-text">
+        Have an idea, a project, or an opportunity?
+        I'd love to hear from you.
+      </p>
+
+      <a
+        class="button button-primary"
+        href="mailto:sojitee585@gmail.com"
+      >
+        Get in Touch ↗
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <a class="logo" href="index.html">
+      SOJITEE<span>®</span>
+    </a>
+
+    <p>
+      Design thoughtfully. Build intentionally.
+    </p>
+
+    <p>
+      © <span id="year"></span> Soji Tee. All rights reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>
